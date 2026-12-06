@@ -1,0 +1,16 @@
+# Gizli bilgiler
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+wp-config.php
+
+# Sistem / editör dosyaları
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+*.zip
+node_modules/
