@@ -5,6 +5,8 @@ COPY index.html /usr/share/nginx/html/index.html
 COPY ramazan-barut-portfolio/style.css /usr/share/nginx/html/style.css
 COPY ramazan-barut-portfolio/favicon.ico /usr/share/nginx/html/favicon.ico
 COPY ramazan-barut-portfolio/assets /usr/share/nginx/html/assets
+COPY robots.txt /usr/share/nginx/html/robots.txt
+COPY sitemap.xml /usr/share/nginx/html/sitemap.xml
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 
 EXPOSE 10000
