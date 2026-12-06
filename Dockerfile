@@ -1,9 +1,10 @@
-FROM wordpress:6-php8.3-apache
+FROM nginx:alpine
 
-# Temayı WordPress'in ilk kurulum dizinine kopyala
-COPY ramazan-barut-portfolio /usr/src/wordpress/wp-content/themes/ramazan-barut-portfolio
+# Statik portföy sitesi: WordPress ve veritabanı yok.
+COPY index.html /usr/share/nginx/html/index.html
+COPY ramazan-barut-portfolio/style.css /usr/share/nginx/html/style.css
+COPY ramazan-barut-portfolio/favicon.ico /usr/share/nginx/html/favicon.ico
+COPY ramazan-barut-portfolio/assets /usr/share/nginx/html/assets
+COPY nginx.conf /etc/nginx/conf.d/default.conf
 
-# Dosya sahipliği
-RUN chown -R www-data:www-data /usr/src/wordpress/wp-content/themes/ramazan-barut-portfolio
-
-EXPOSE 80
+EXPOSE 10000
